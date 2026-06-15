@@ -188,25 +188,25 @@ Machine learning models successfully identified patterns associated with booking
 
 ## Business Recommendations
 
-### 1. Prioritize High-Probability Customers
-
-Use predictive scoring models to identify customers most likely to complete bookings and focus marketing resources accordingly.
-
-### 2. Optimize Marketing by Market
+### 1. Optimize Marketing by Market
 
 Tailor promotional strategies to geographic regions based on observed booking behavior and conversion performance.
 
-### 3. Improve Customer Journey Timing
+### 2. Improve Customer Journey Timing
 
 Adjust communication strategies based on booking lead time patterns to engage customers at the most effective moments.
 
-### 4. Focus on High-Performing Channels
+### 3. Focus on High-Performing Channels
 
 Allocate greater marketing investment toward channels with stronger conversion performance.
 
-### 5. Personalize Customer Offers
+### 4. Personalize Customer Offers
 
 Use customer preferences and historical behavior to create more targeted offers that increase booking likelihood.
+
+### 5. Prioritize High-Probability Customers
+
+Use predictive scoring models to identify customers most likely to complete bookings and focus marketing resources accordingly.
 
 ---
 
