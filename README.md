@@ -258,8 +258,8 @@ British_Airways_Booking_Prediction/
 
 Data Analyst | Statistical Modeling | Machine Learning | Business Intelligence
 
-GitHub: [delphi168]
+GitHub: delphi168
 
-LinkedIn: [linkedin.com/in/david-ogu]
+LinkedIn: linkedin.com/in/david-ogu
 
 ---
